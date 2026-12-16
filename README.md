@@ -34,23 +34,3 @@ Electronics and Communications Engineering graduate focused on building practica
 **Machine Learning:** PyTorch · TensorFlow · Keras · Scikit-learn · OpenCV · NLP  
 **Programming & data:** Python · SQL · NumPy · Pandas · C (Basic)  
 **Tools:** FastAPI · Vector Databases · Docker · Git · GitHub
-
-## 🎓 Education & certifications
-
-- **B.Eng. in Electronics and Communications Engineering**, Mansoura Higher Institute of Engineering and Technology · 2026 · GPA: 3.5
-- **Generative AI Professional**, DEPI – MCIT · 2025
-- **Deep Learning & Python Programming**, Mahara-Tech · 2025
-
-## 🤝 Leadership & languages
-
-- Member Development Head, IEEE Student Branch, Mansoura (2024–2025); led the team and organized technical and soft-skills training sessions.
-- Arabic (Native) · English (B2) · Spanish (A2)
-
-## 📊 GitHub at a glance
-
-<div align="center">
-
-[![Fares's GitHub stats](https://github-readme-stats.vercel.app/api?username=Fares-511&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/Fares-511)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fares-511&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/Fares-511?tab=repositories)
-
-</div>
