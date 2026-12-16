@@ -6,7 +6,7 @@
 
 Electronics and Communications Engineering graduate focused on building practical AI applications, from forecasting systems to Arabic voice assistants. I work with Python, deep learning, LLMs, and retrieval-augmented generation.
 
-[LinkedIn](https://linkedin.com/in/fares-mohamed123) · [Email](mailto:fares_152003@hotmail.com) · [GitHub](https://github.com/Fares-511)
+[LinkedIn](https://linkedin.com/in/fares-mohamed123) · [Email](mailto:fares_152003@hotmail.com) 
 
 </div>
 
