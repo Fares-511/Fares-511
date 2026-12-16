@@ -1,15 +1,12 @@
 <div align="center">
 
-# Hi, I'm Fares Mohamed 👋
+# Hi, I'm Fares Mohamed Awad 👋
 
-### AI & Data Science | Building practical, human-centered software
+### AI Engineer | Generative AI · LLMs · RAG · Voice AI
 
-I enjoy turning real-world problems into useful products with **machine learning, data, and AI-powered applications**. My work spans predictive modeling, conversational AI, and full-stack tools.
+Electronics and Communications Engineering graduate focused on building practical AI applications, from forecasting systems to Arabic voice assistants. I work with Python, deep learning, LLMs, and retrieval-augmented generation.
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge)](https://github.com/Fares-511?tab=repositories)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[LinkedIn](https://linkedin.com/in/fares-mohamed123) · [Email](mailto:fares152003@hotmail.com) · [GitHub](https://github.com/Fares-511)
 
 </div>
 
@@ -17,17 +14,37 @@ I enjoy turning real-world problems into useful products with **machine learning
 
 ## 🚀 Featured projects
 
-| Project | What it does |
-| --- | --- |
-| [**VoiceDine AI**](https://github.com/Fares-511/VoiceDine-AI) | AI voice ordering and restaurant operations platform, with Egyptian Arabic and English support. |
-| [**VetAssign AI**](https://github.com/Fares-511/vetassign) | Multi-agent academic assignment studio with verified scientific references and formatted Word/PDF exports. |
-| [**Applied Machine Learning Showcase**](https://github.com/Fares-511/Applied-Machine-Learning-Showcase-From-Customer-Churn-to-Fraud-Detection-) | End-to-end ML projects for customer churn, house-price forecasting, and credit-card fraud detection. |
-| [**Marketplace Data Analysis**](https://github.com/Fares-511/Data-analysis) | Exploratory analysis of marketplace sales data. |
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [Stock Price Prediction Platform](https://github.com/Fares-511/Graduation-project) | Graduation project: stock forecasting system with Gemini-driven insights and a Flutter mobile interface. | Stacked LSTM · FastAPI · Flutter · Gemini |
+| [Arabic Voice AI Call Center](https://github.com/Fares-511/VoiceDine-AI) | Arabic voice assistant combining RAG and speech-to-text/text-to-speech for domain-specific queries. | LLMs · RAG · LangChain · STT/TTS |
 
-## 🧰 What I work with
+## 💼 Experience
 
-**Languages & data:** Python · SQL · Jupyter · data analysis · machine learning · deep learning  
-**AI & applications:** FastAPI · LangGraph · React · Next.js · conversational AI · RAG
+- **AI Model Trainer & Evaluator — Freelance (Outlier / Micro1)** · Sep 2026–Present  
+  Evaluate LLM responses for technical accuracy, reasoning quality, and instruction adherence.
+- **Generative AI Intern — DEPI, MCIT** · Jun–Dec 2025  
+  Completed the AI & Data Science – Generative AI professional track, with practical work in machine learning, deep learning, computer vision, and NLP.
+- **Telecommunications Intern — WE (Telecom Egypt)** · Apr–May 2025  
+  Assisted with troubleshooting fiber-optic, DSL, and mobile network systems and routine maintenance.
+
+## 🧰 Technical skills
+
+**Generative AI:** LLMs · RAG · LangChain · LangGraph · Prompt Engineering · AI Agents · Voice AI (STT/TTS)  
+**Machine Learning:** PyTorch · TensorFlow · Keras · Scikit-learn · OpenCV · NLP  
+**Programming & data:** Python · SQL · NumPy · Pandas · C (Basic)  
+**Tools:** FastAPI · Vector Databases · Docker · Git · GitHub
+
+## 🎓 Education & certifications
+
+- **B.Eng. in Electronics and Communications Engineering**, Mansoura Higher Institute of Engineering and Technology · 2026 · GPA: 3.5
+- **Generative AI Professional**, DEPI – MCIT · 2025
+- **Deep Learning & Python Programming**, Mahara-Tech · 2025
+
+## 🤝 Leadership & languages
+
+- Member Development Head, IEEE Student Branch, Mansoura (2024–2025); led the team and organized technical and soft-skills training sessions.
+- Arabic (Native) · English (B2) · Spanish (A2)
 
 ## 📊 GitHub at a glance
 
@@ -35,13 +52,5 @@ I enjoy turning real-world problems into useful products with **machine learning
 
 [![Fares's GitHub stats](https://github-readme-stats.vercel.app/api?username=Fares-511&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/Fares-511)
 [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fares-511&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/Fares-511?tab=repositories)
-
-</div>
-
----
-
-<div align="center">
-
-**Thanks for stopping by!** Feel free to explore my repositories and connect through GitHub.
 
 </div>
